@@ -1,23 +1,38 @@
 # Python Django: Student Management API
 
+## Setup Instructions
+
+### Environment Setup
+1. **Install dependencies:**
+```bash
+pip3 install -r requirements.txt
+```
+
+2. **Configure environment variables:**
+   - Copy `.env.example` to `.env`
+   - Generate a new SECRET_KEY for your environment:
+   ```bash
+   openssl rand -base64 32
+   ```
+   - Update the `.env` file with your secret key and other settings
+
+3. **Run the application:**
+```bash
+python3 manage.py makemigrations && python3 manage.py migrate --run-syncdb && python3 manage.py runserver 0.0.0.0:8000
+```
+
+4. **Run tests:**
+```bash
+python3 manage.py test
+```
+
+## Security Notice
+⚠️ **Important**: Never commit `.env` files or expose secret keys in your code. The `.env` file contains sensitive information and should remain local to your development environment.
+
 ## Read-Only Files:
 - app/tests.py
 - app/models.py
 - manage.py
-
-**Commands**
-- install:
-```bash
-pip3 install -r requirements.txt;
-```
-- run:
-```bash
-python3 manage.py makemigrations && python3 manage.py migrate --run-syncdb && python3 manage.py runserver 0.0.0.0:8000
-```
-- test:
-```bash
-python3 manage.py test
-```
 
 ## Question description
 
